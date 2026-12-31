@@ -42,6 +42,12 @@ def write_text(rel_path: str, content: str) -> None:
 def render_analytics_and_ads(monetization: dict[str, Any]) -> str:
     analytics = monetization.get("analytics", {})
     snippets: list[str] = []
+    gsc = analytics.get("google_site_verification", "").strip()
+    if gsc:
+        snippets.append(f'<meta name="google-site-verification" content="{esc(gsc)}">')
+    bing = analytics.get("bing_site_verification", "").strip()
+    if bing:
+        snippets.append(f'<meta name="msvalidate.01" content="{esc(bing)}">')
     ga_id = analytics.get("google_analytics_id", "").strip()
     if ga_id:
         snippets.append(

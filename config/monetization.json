@@ -2,11 +2,13 @@
   "brand": {
     "name": "MarginStack",
     "tagline": "2027 Creator & SaaS Fee Calculators — Keep More of What You Earn",
-    "domain": "https://marginstack.pages.dev",
-    "support_email": "hello@marginstack.dev",
+    "domain": "https://marginstack.calchq.workers.dev",
+    "support_email": "marginstackhq@gmail.com",
     "year": 2027
   },
   "analytics": {
+    "google_site_verification": "FUdHpX6BJYU7wnv5NL0WTJGStwYIi-_ON-Nbacz6UsM",
+    "bing_site_verification": "",
     "google_analytics_id": "",
     "plausible_domain": "",
     "google_adsense_client_id": ""

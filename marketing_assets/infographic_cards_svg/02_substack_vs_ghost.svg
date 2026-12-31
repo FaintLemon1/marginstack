@@ -35,5 +35,5 @@
   <text x="148" y="1108" fill="#064e3b" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="800">That is +$29,772 saved over 3 years at the exact same volume.</text>
 
   <!-- Footer URL -->
-  <text x="104" y="1224" fill="#94a3b8" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700">Run your exact numbers free: marginstack.pages.dev/compare/substack-vs-ghost-calculator/</text>
+  <text x="104" y="1224" fill="#94a3b8" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700">Run your exact numbers free: marginstack.calchq.workers.dev/compare/substack-vs-ghost-calculator/</text>
 </svg>

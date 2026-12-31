@@ -19,7 +19,7 @@ A lot of pricing comparisons ignore stacked payment processor fees (2.9% + $0.30
 When `Substack` still makes sense: Beginners validating a brand-new paid newsletter under $500/mo.
 When `Beehiiv` wins: Growth-focused newsletter operators earning $500+/mo or monetizing via sponsorships.
 
-If you want to test your own numbers/AOV, I put an interactive zero-signup slider online here: https://marginstack.pages.dev/compare/substack-vs-beehiiv-calculator/?a=500&b=10
+If you want to test your own numbers/AOV, I put an interactive zero-signup slider online here: https://marginstack.calchq.workers.dev/compare/substack-vs-beehiiv-calculator/?a=500&b=10
 
 ---
 ## Post #2 — Target: `r/Blogging or r/Newsletters`
@@ -38,7 +38,7 @@ A lot of pricing comparisons ignore stacked payment processor fees (2.9% + $0.30
 When `Substack` still makes sense: Beginners validating a brand-new paid newsletter under $500/mo.
 When `Ghost (Pro)` wins: Independent media brands, writers, and SEO-driven membership publications.
 
-If you want to test your own numbers/AOV, I put an interactive zero-signup slider online here: https://marginstack.pages.dev/compare/substack-vs-ghost-calculator/?a=800&b=10
+If you want to test your own numbers/AOV, I put an interactive zero-signup slider online here: https://marginstack.calchq.workers.dev/compare/substack-vs-ghost-calculator/?a=800&b=10
 
 ---
 ## Post #3 — Target: `r/SideProject or r/indiehackers`
@@ -57,7 +57,7 @@ A lot of pricing comparisons ignore stacked payment processor fees (2.9% + $0.30
 When `Gumroad` still makes sense: Testing your very first digital download before reaching $500/mo.
 When `Lemon Squeezy` wins: Indie SaaS, templates, Notion packs, and digital downloads sold globally.
 
-If you want to test your own numbers/AOV, I put an interactive zero-signup slider online here: https://marginstack.pages.dev/compare/gumroad-vs-lemon-squeezy-calculator/?a=5000&b=25
+If you want to test your own numbers/AOV, I put an interactive zero-signup slider online here: https://marginstack.calchq.workers.dev/compare/gumroad-vs-lemon-squeezy-calculator/?a=5000&b=25
 
 ---
 ## Post #4 — Target: `r/passive_income or r/DigitalMarketing`
@@ -76,7 +76,7 @@ A lot of pricing comparisons ignore stacked payment processor fees (2.9% + $0.30
 When `Gumroad` still makes sense: Testing your very first digital download before reaching $500/mo.
 When `Payhip` wins: Ebook, template, and printable sellers scaling past Gumroad's 10% fee.
 
-If you want to test your own numbers/AOV, I put an interactive zero-signup slider online here: https://marginstack.pages.dev/compare/gumroad-vs-payhip-calculator/?a=5000&b=20
+If you want to test your own numbers/AOV, I put an interactive zero-signup slider online here: https://marginstack.calchq.workers.dev/compare/gumroad-vs-payhip-calculator/?a=5000&b=20
 
 ---
 ## Post #5 — Target: `r/Creators or r/Tiktokhelp`
@@ -95,7 +95,7 @@ A lot of pricing comparisons ignore stacked payment processor fees (2.9% + $0.30
 When `Gumroad` still makes sense: Testing your very first digital download before reaching $500/mo.
 When `Stan Store` wins: Faceless Shorts/TikTok/Reels accounts driving bio clicks to digital products.
 
-If you want to test your own numbers/AOV, I put an interactive zero-signup slider online here: https://marginstack.pages.dev/compare/gumroad-vs-stan-store-calculator/?a=4000&b=29
+If you want to test your own numbers/AOV, I put an interactive zero-signup slider online here: https://marginstack.calchq.workers.dev/compare/gumroad-vs-stan-store-calculator/?a=4000&b=29
 
 ---
 ## Post #6 — Target: `r/Patreon or r/CourseCreation`
@@ -114,7 +114,7 @@ A lot of pricing comparisons ignore stacked payment processor fees (2.9% + $0.30
 When `Patreon` still makes sense: Artists, podcasters, and small fan clubs under $1,000/mo.
 When `Skool` wins: Paid communities, coaching cohorts, and course creators optimizing retention.
 
-If you want to test your own numbers/AOV, I put an interactive zero-signup slider online here: https://marginstack.pages.dev/compare/patreon-vs-skool-calculator/?a=5000&b=49
+If you want to test your own numbers/AOV, I put an interactive zero-signup slider online here: https://marginstack.calchq.workers.dev/compare/patreon-vs-skool-calculator/?a=5000&b=49
 
 ---
 ## Post #7 — Target: `r/OnlineCourses or r/Entrepreneur`
@@ -133,7 +133,7 @@ A lot of pricing comparisons ignore stacked payment processor fees (2.9% + $0.30
 When `Teachable` still makes sense: Structured self-paced video academies with upsell funnels.
 When `Thinkific` wins: Educators wanting 0% platform fees without paying $119+/mo upfront.
 
-If you want to test your own numbers/AOV, I put an interactive zero-signup slider online here: https://marginstack.pages.dev/compare/teachable-vs-thinkific-calculator/?a=4000&b=99
+If you want to test your own numbers/AOV, I put an interactive zero-signup slider online here: https://marginstack.calchq.workers.dev/compare/teachable-vs-thinkific-calculator/?a=4000&b=99
 
 ---
 ## Post #8 — Target: `r/automation or r/SaaS`
@@ -152,7 +152,7 @@ A lot of pricing comparisons ignore stacked payment processor fees (2.9% + $0.30
 When `Zapier` still makes sense: Low-volume business glue where obscure SaaS connectors save engineering hours.
 When `Make.com` wins: Agencies, faceless content pipelines, and AI automations running 5,000-200,000 ops/mo.
 
-If you want to test your own numbers/AOV, I put an interactive zero-signup slider online here: https://marginstack.pages.dev/compare/zapier-vs-make-calculator/?a=10000&b=6
+If you want to test your own numbers/AOV, I put an interactive zero-signup slider online here: https://marginstack.calchq.workers.dev/compare/zapier-vs-make-calculator/?a=10000&b=6
 
 ---
 ## Post #9 — Target: `r/n8n or r/AI_Agents`
@@ -171,7 +171,7 @@ A lot of pricing comparisons ignore stacked payment processor fees (2.9% + $0.30
 When `Zapier` still makes sense: Low-volume business glue where obscure SaaS connectors save engineering hours.
 When `n8n Cloud` wins: Complex multi-step AI pipelines, scraping/content loops, and cost-conscious builders.
 
-If you want to test your own numbers/AOV, I put an interactive zero-signup slider online here: https://marginstack.pages.dev/compare/zapier-vs-n8n-cloud-calculator/?a=15000&b=8
+If you want to test your own numbers/AOV, I put an interactive zero-signup slider online here: https://marginstack.calchq.workers.dev/compare/zapier-vs-n8n-cloud-calculator/?a=15000&b=8
 
 ---
 ## Post #10 — Target: `r/ecommerce or r/smallbusiness`
@@ -190,7 +190,7 @@ A lot of pricing comparisons ignore stacked payment processor fees (2.9% + $0.30
 When `Shopify` still makes sense: Dedicated physical or high-volume digital product brands scaling revenue.
 When `WooCommerce (Hostinger)` wins: Bootstrapped stores, SEO-led affiliate + commerce sites, and maximum margin owners.
 
-If you want to test your own numbers/AOV, I put an interactive zero-signup slider online here: https://marginstack.pages.dev/compare/shopify-vs-woocommerce-hostinger-calculator/?a=10000&b=50
+If you want to test your own numbers/AOV, I put an interactive zero-signup slider online here: https://marginstack.calchq.workers.dev/compare/shopify-vs-woocommerce-hostinger-calculator/?a=10000&b=50
 
 ---
 ## Post #11 — Target: `r/web_design or r/webflow`
@@ -209,7 +209,7 @@ A lot of pricing comparisons ignore stacked payment processor fees (2.9% + $0.30
 When `Webflow E-Commerce` still makes sense: Design-first brands and custom digital/boutique catalogs.
 When `Framer (+ Stripe/Lemon)` wins: SaaS landing pages, digital template businesses, agencies, and high-converting micro-sites.
 
-If you want to test your own numbers/AOV, I put an interactive zero-signup slider online here: https://marginstack.pages.dev/compare/webflow-vs-framer-calculator/?a=8000&b=60
+If you want to test your own numbers/AOV, I put an interactive zero-signup slider online here: https://marginstack.calchq.workers.dev/compare/webflow-vs-framer-calculator/?a=8000&b=60
 
 ---
 ## Post #12 — Target: `r/freelance or r/Upwork`
@@ -228,4 +228,4 @@ A lot of pricing comparisons ignore stacked payment processor fees (2.9% + $0.30
 When `Fiverr` still makes sense: Productized micro-services acquiring first buyer reviews before moving to direct retainers.
 When `Contra` wins: Designers, engineers, and marketers bringing direct clients or pitching tech startups.
 
-If you want to test your own numbers/AOV, I put an interactive zero-signup slider online here: https://marginstack.pages.dev/compare/fiverr-vs-contra-calculator/?a=6000&b=1000
+If you want to test your own numbers/AOV, I put an interactive zero-signup slider online here: https://marginstack.calchq.workers.dev/compare/fiverr-vs-contra-calculator/?a=6000&b=1000
