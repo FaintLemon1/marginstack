@@ -1,0 +1,555 @@
+{
+  "categories": [
+    {
+      "id": "newsletters",
+      "name": "Newsletter Platforms",
+      "short_name": "Newsletters",
+      "mode": "subscribers",
+      "description": "Compare platform cuts, Stripe processing fees, and flat-tier break-even points for paid newsletters.",
+      "input_a": {
+        "label": "Paid Subscribers",
+        "unit": "subscribers",
+        "min": 20,
+        "max": 10000,
+        "step": 20,
+        "default": 500
+      },
+      "input_b": {
+        "label": "Monthly Subscription Price",
+        "unit": "USD",
+        "min": 5,
+        "max": 100,
+        "step": 1,
+        "default": 10
+      },
+      "milestones": [
+        {"slug_part": "100-subscribers", "label": "100 Paid Subscribers ($1,000/mo)", "a": 100, "b": 10},
+        {"slug_part": "500-subscribers", "label": "500 Paid Subscribers ($5,000/mo)", "a": 500, "b": 10},
+        {"slug_part": "1000-subscribers", "label": "1,000 Paid Subscribers ($10,000/mo)", "a": 1000, "b": 10},
+        {"slug_part": "2500-subscribers", "label": "2,500 Paid Subscribers ($25,000/mo)", "a": 2500, "b": 10}
+      ]
+    },
+    {
+      "id": "digital-products",
+      "name": "Digital Products & Merchant of Record",
+      "short_name": "Digital Products",
+      "mode": "revenue",
+      "description": "Calculate real take-home pay across Gumroad, Lemon Squeezy, Paddle, Payhip, Stan Store, Whop, and Stripe.",
+      "input_a": {
+        "label": "Monthly Gross Sales",
+        "unit": "USD",
+        "min": 200,
+        "max": 50000,
+        "step": 200,
+        "default": 5000
+      },
+      "input_b": {
+        "label": "Average Product Price",
+        "unit": "USD",
+        "min": 5,
+        "max": 500,
+        "step": 5,
+        "default": 25
+      },
+      "milestones": [
+        {"slug_part": "1000-revenue", "label": "$1,000/mo in Digital Sales", "a": 1000, "b": 25},
+        {"slug_part": "5000-revenue", "label": "$5,000/mo in Digital Sales", "a": 5000, "b": 25},
+        {"slug_part": "10000-revenue", "label": "$10,000/mo in Digital Sales", "a": 10000, "b": 25},
+        {"slug_part": "25000-revenue", "label": "$25,000/mo in Digital Sales", "a": 25000, "b": 25}
+      ]
+    },
+    {
+      "id": "courses-communities",
+      "name": "Courses & Paid Communities",
+      "short_name": "Courses & Communities",
+      "mode": "revenue",
+      "description": "See exactly when flat-fee platforms like Skool, Thinkific, and Kajabi beat percentage-cut platforms like Patreon.",
+      "input_a": {
+        "label": "Monthly Gross Revenue",
+        "unit": "USD",
+        "min": 200,
+        "max": 50000,
+        "step": 200,
+        "default": 5000
+      },
+      "input_b": {
+        "label": "Average Membership / Course Price",
+        "unit": "USD",
+        "min": 10,
+        "max": 1000,
+        "step": 5,
+        "default": 50
+      },
+      "milestones": [
+        {"slug_part": "1000-revenue", "label": "$1,000/mo Community Revenue", "a": 1000, "b": 50},
+        {"slug_part": "3000-revenue", "label": "$3,000/mo Community Revenue", "a": 3000, "b": 50},
+        {"slug_part": "10000-revenue", "label": "$10,000/mo Community Revenue", "a": 10000, "b": 50},
+        {"slug_part": "25000-revenue", "label": "$25,000/mo Community Revenue", "a": 25000, "b": 50}
+      ]
+    },
+    {
+      "id": "automation-ai",
+      "name": "Workflow Automation & AI Ops",
+      "short_name": "Automation & AI",
+      "mode": "automation",
+      "description": "Compare per-step billing (Zapier), per-module billing (Make), and per-workflow billing (n8n Cloud) on real multi-step workflows.",
+      "input_a": {
+        "label": "Monthly Workflow Runs",
+        "unit": "runs",
+        "min": 500,
+        "max": 100000,
+        "step": 500,
+        "default": 10000
+      },
+      "input_b": {
+        "label": "Steps per Workflow",
+        "unit": "steps",
+        "min": 2,
+        "max": 20,
+        "step": 1,
+        "default": 5
+      },
+      "milestones": [
+        {"slug_part": "2500-runs", "label": "2,500 Monthly Runs (5 Steps)", "a": 2500, "b": 5},
+        {"slug_part": "10000-runs", "label": "10,000 Monthly Runs (5 Steps)", "a": 10000, "b": 5},
+        {"slug_part": "25000-runs", "label": "25,000 Monthly Runs (6 Steps)", "a": 25000, "b": 6},
+        {"slug_part": "50000-runs", "label": "50,000 Monthly Runs (8 Steps)", "a": 50000, "b": 8}
+      ]
+    },
+    {
+      "id": "ecommerce-web",
+      "name": "E-Commerce & Web Builders",
+      "short_name": "E-Commerce & Web",
+      "mode": "revenue",
+      "description": "Model subscription plans, platform transaction fees, and card processing rates across Shopify, WooCommerce, Framer, Webflow, and Squarespace.",
+      "input_a": {
+        "label": "Monthly Online Sales",
+        "unit": "USD",
+        "min": 500,
+        "max": 100000,
+        "step": 500,
+        "default": 10000
+      },
+      "input_b": {
+        "label": "Average Order Value (AOV)",
+        "unit": "USD",
+        "min": 15,
+        "max": 500,
+        "step": 5,
+        "default": 50
+      },
+      "milestones": [
+        {"slug_part": "2500-sales", "label": "$2,500/mo Store Revenue", "a": 2500, "b": 50},
+        {"slug_part": "10000-sales", "label": "$10,000/mo Store Revenue", "a": 10000, "b": 50},
+        {"slug_part": "25000-sales", "label": "$25,000/mo Store Revenue", "a": 25000, "b": 50},
+        {"slug_part": "50000-sales", "label": "$50,000/mo Store Revenue", "a": 50000, "b": 50}
+      ]
+    },
+    {
+      "id": "freelance",
+      "name": "Freelance Marketplaces & Direct Billing",
+      "short_name": "Freelance Billing",
+      "mode": "revenue",
+      "description": "See how much of your freelance income goes to Fiverr (20%) and Upwork (10%) vs 0%-commission Contra and Wise Business.",
+      "input_a": {
+        "label": "Monthly Client Billing",
+        "unit": "USD",
+        "min": 500,
+        "max": 40000,
+        "step": 500,
+        "default": 6000
+      },
+      "input_b": {
+        "label": "Average Project / Invoice Size",
+        "unit": "USD",
+        "min": 50,
+        "max": 10000,
+        "step": 50,
+        "default": 1500
+      },
+      "milestones": [
+        {"slug_part": "2000-earnings", "label": "$2,000/mo Freelance Billing", "a": 2000, "b": 500},
+        {"slug_part": "5000-earnings", "label": "$5,000/mo Freelance Billing", "a": 5000, "b": 1000},
+        {"slug_part": "10000-earnings", "label": "$10,000/mo Freelance Billing", "a": 10000, "b": 2000},
+        {"slug_part": "20000-earnings", "label": "$20,000/mo Freelance Billing", "a": 20000, "b": 2500}
+      ]
+    }
+  ],
+  "platforms": [
+    {
+      "id": "substack",
+      "name": "Substack",
+      "category": "newsletters",
+      "summary": "Free to start, but charges a permanent 10% platform revenue cut plus Stripe payment and recurring billing fees.",
+      "pros": ["Zero fixed monthly fee before you earn", "Built-in reader network discovery", "Simple editor and podcast support"],
+      "cons": ["10% revenue share scales painfully fast", "Stripe 2.9% + $0.30 + 0.7% recurring fee stacks on top", "Limited design and SEO customization"],
+      "best_for": "Beginners validating a brand-new paid newsletter under $500/mo",
+      "tiers": [
+        {"name": "Standard (10% Cut)", "monthly_fee": 0, "platform_pct": 10.0, "platform_fixed": 0.0, "processing_pct": 3.6, "processing_fixed": 0.30}
+      ]
+    },
+    {
+      "id": "beehiiv",
+      "name": "Beehiiv",
+      "category": "newsletters",
+      "summary": "Takes 0% cut of paid subscriptions on flat monthly tiers, plus built-in ad network and paid recommendations.",
+      "pros": ["0% platform cut on paid newsletter revenue", "Built-in Ad Network & Boosts monetization", "Advanced SEO, referral program, and analytics"],
+      "cons": ["Paid subscriptions require the Scale plan ($43/mo)", "More settings than minimalist editors"],
+      "best_for": "Growth-focused newsletter operators earning $500+/mo or monetizing via sponsorships",
+      "tiers": [
+        {"name": "Scale (Annual Rate)", "monthly_fee": 43, "platform_pct": 0.0, "platform_fixed": 0.0, "processing_pct": 2.9, "processing_fixed": 0.30},
+        {"name": "Max (Annual Rate)", "monthly_fee": 96, "platform_pct": 0.0, "platform_fixed": 0.0, "processing_pct": 2.9, "processing_fixed": 0.30}
+      ]
+    },
+    {
+      "id": "kit",
+      "name": "Kit (ConvertKit)",
+      "category": "newsletters",
+      "summary": "Creator marketing automation suite with visual sequences, digital products, and low 0.6% commerce markup over Stripe.",
+      "pros": ["Powerful visual email automations and tagging", "Sell digital products & paid newsletters in one place", "Creator Network cross-promotions"],
+      "cons": ["Monthly subscriber-based pricing scales with list size", "0.6% fee above raw Stripe on Kit Commerce"],
+      "best_for": "Creators combining newsletters with automated product funnels and courses",
+      "tiers": [
+        {"name": "Creator", "monthly_fee": 33, "platform_pct": 0.6, "platform_fixed": 0.0, "processing_pct": 2.9, "processing_fixed": 0.30},
+        {"name": "Creator Pro", "monthly_fee": 66, "platform_pct": 0.6, "platform_fixed": 0.0, "processing_pct": 2.9, "processing_fixed": 0.30}
+      ]
+    },
+    {
+      "id": "ghost",
+      "name": "Ghost (Pro)",
+      "category": "newsletters",
+      "summary": "Open-source independent publishing & membership CMS with 0% platform transaction fees and full SEO ownership.",
+      "pros": ["0% transaction fee across paid membership tiers", "Best-in-class blog SEO, custom themes, and speed", "100% open-source portability"],
+      "cons": ["No built-in social feed like Substack Notes", "Subscriber tiers scale with active member count"],
+      "best_for": "Independent media brands, writers, and SEO-driven membership publications",
+      "tiers": [
+        {"name": "Creator", "monthly_fee": 29, "platform_pct": 0.0, "platform_fixed": 0.0, "processing_pct": 2.9, "processing_fixed": 0.30},
+        {"name": "Team", "monthly_fee": 50, "platform_pct": 0.0, "platform_fixed": 0.0, "processing_pct": 2.9, "processing_fixed": 0.30}
+      ]
+    },
+    {
+      "id": "gumroad",
+      "name": "Gumroad",
+      "category": "digital-products",
+      "summary": "Zero monthly fee Merchant of Record, but charges 10% + $0.50 per direct sale on top of payment processor fees.",
+      "pros": ["$0 monthly cost and instant 5-minute setup", "Acts as Merchant of Record handling global VAT/sales tax", "Optional Discover marketplace traffic"],
+      "cons": ["10% + $0.50 platform cut plus 2.9% + $0.30 processing eats ~14-18% on low-ticket items", "Limited checkout customization"],
+      "best_for": "Testing your very first digital download before reaching $500/mo",
+      "tiers": [
+        {"name": "Flat 10% + $0.50", "monthly_fee": 0, "platform_pct": 10.0, "platform_fixed": 0.50, "processing_pct": 2.9, "processing_fixed": 0.30}
+      ]
+    },
+    {
+      "id": "lemon-squeezy",
+      "name": "Lemon Squeezy",
+      "category": "digital-products",
+      "summary": "Modern Merchant of Record backed by Stripe charging 5% + $0.50 all-in for standard card sales with global tax compliance.",
+      "pros": ["Half the base percentage fee of Gumroad", "Handles global EU VAT & US sales tax automatically", "Built-in software license keys, subscriptions, and affiliates"],
+      "cons": ["Extra +1.5% on international/PayPal transactions", "Payout holds for brand-new accounts during verification"],
+      "best_for": "Indie SaaS, templates, Notion packs, and digital downloads sold globally",
+      "tiers": [
+        {"name": "Standard MoR (5% + $0.50)", "monthly_fee": 0, "platform_pct": 5.0, "platform_fixed": 0.50, "processing_pct": 0.0, "processing_fixed": 0.0}
+      ]
+    },
+    {
+      "id": "paddle",
+      "name": "Paddle",
+      "category": "digital-products",
+      "summary": "B2B-ready SaaS Merchant of Record handling global sales tax, invoicing, and churn recovery for 5% + $0.50.",
+      "pros": ["Full global sales tax & compliance liability protection", "Smart payment routing & B2B VAT invoicing", "No fixed monthly fee"],
+      "cons": ["Requires domain/product approval review", "Overkill for simple $5 creator PDFs"],
+      "best_for": "Micro-SaaS founders, desktop apps, and recurring software subscriptions",
+      "tiers": [
+        {"name": "Pay-As-You-Go (5% + $0.50)", "monthly_fee": 0, "platform_pct": 5.0, "platform_fixed": 0.50, "processing_pct": 0.0, "processing_fixed": 0.0}
+      ]
+    },
+    {
+      "id": "payhip",
+      "name": "Payhip",
+      "category": "digital-products",
+      "summary": "Flexible digital store with EU/UK VAT handling and smart upgradeable tiers from $0/mo (5% fee) to $99/mo (0% fee).",
+      "pros": ["Start at $0/mo with only a 5% platform fee", "Upgrade to 0% platform fee once sales grow", "Handles digital EU & UK VAT automatically"],
+      "cons": ["Not a full MoR for US state sales tax nexus", "Storefront templates look simpler out of the box"],
+      "best_for": "Ebook, template, and printable sellers scaling past Gumroad's 10% fee",
+      "tiers": [
+        {"name": "Free Forever (5%)", "monthly_fee": 0, "platform_pct": 5.0, "platform_fixed": 0.0, "processing_pct": 2.9, "processing_fixed": 0.30},
+        {"name": "Plus ($29/mo + 2%)", "monthly_fee": 29, "platform_pct": 2.0, "platform_fixed": 0.0, "processing_pct": 2.9, "processing_fixed": 0.30},
+        {"name": "Pro ($99/mo + 0%)", "monthly_fee": 99, "platform_pct": 0.0, "platform_fixed": 0.0, "processing_pct": 2.9, "processing_fixed": 0.30}
+      ]
+    },
+    {
+      "id": "whop",
+      "name": "Whop",
+      "category": "digital-products",
+      "summary": "Fast-growing marketplace and checkout for digital products, Discord/Telegram access, software, and communities at 3% platform fee.",
+      "pros": ["No fixed monthly subscription required", "Low 3% base platform fee on direct links", "Built-in affiliate marketplace, Discord gating, and courses"],
+      "cons": ["Marketplace discovery traffic has higher commission", "Brand aesthetic leans heavily toward trading/creator communities"],
+      "best_for": "Creators selling gated access, templates, software tools, and memberships with $0 upfront",
+      "tiers": [
+        {"name": "Direct Link (3% + Processing)", "monthly_fee": 0, "platform_pct": 3.0, "platform_fixed": 0.0, "processing_pct": 2.7, "processing_fixed": 0.30}
+      ]
+    },
+    {
+      "id": "stan-store",
+      "name": "Stan Store",
+      "category": "digital-products",
+      "summary": "High-converting mobile link-in-bio storefront for TikTok, Instagram, and Shorts creators with 0% platform transaction fees.",
+      "pros": ["0% platform cut on every digital sale or coaching call", "1-tap mobile checkout optimized for social bio traffic", "Includes calendar booking, courses, and email capture"],
+      "cons": ["Starts at $29/mo even with zero sales", "Less suited for multi-page SEO catalogs"],
+      "best_for": "Faceless Shorts/TikTok/Reels accounts driving bio clicks to digital products",
+      "tiers": [
+        {"name": "Creator ($29/mo)", "monthly_fee": 29, "platform_pct": 0.0, "platform_fixed": 0.0, "processing_pct": 2.9, "processing_fixed": 0.30},
+        {"name": "Creator Pro ($99/mo)", "monthly_fee": 99, "platform_pct": 0.0, "platform_fixed": 0.0, "processing_pct": 2.9, "processing_fixed": 0.30}
+      ]
+    },
+    {
+      "id": "stripe",
+      "name": "Stripe Payment Links",
+      "category": "digital-products",
+      "summary": "Raw direct payment processing at 2.9% + $0.30 with $0 monthly fee—lowest cost, though you manage tax compliance yourself.",
+      "pros": ["Lowest raw cost at almost every revenue level", "$0 fixed monthly cost", "Instant Payment Links and full API control"],
+      "cons": ["Not a Merchant of Record (you manage VAT/sales tax compliance)", "No built-in course hosting or license key portal without extras"],
+      "best_for": "Custom web apps, high-ticket offers, and builders comfortable managing Stripe Tax",
+      "tiers": [
+        {"name": "Direct Card (2.9% + $0.30)", "monthly_fee": 0, "platform_pct": 0.0, "platform_fixed": 0.0, "processing_pct": 2.9, "processing_fixed": 0.30}
+      ]
+    },
+    {
+      "id": "patreon",
+      "name": "Patreon",
+      "category": "courses-communities",
+      "summary": "Household name for fan memberships, but takes an ongoing 8% platform cut plus payment processing on every recurring pledge.",
+      "pros": ["Zero upfront monthly cost", "High brand trust among fans and patrons", "Native mobile app for audio, video, and posts"],
+      "cons": ["8% platform fee costs thousands per year as memberships scale", "Weak structured course LMS and gamification vs Skool"],
+      "best_for": "Artists, podcasters, and small fan clubs under $1,000/mo",
+      "tiers": [
+        {"name": "Pro (8% Cut)", "monthly_fee": 0, "platform_pct": 8.0, "platform_fixed": 0.0, "processing_pct": 2.9, "processing_fixed": 0.30}
+      ]
+    },
+    {
+      "id": "skool",
+      "name": "Skool",
+      "category": "courses-communities",
+      "summary": "Combines gamified community forums, leaderboards, events, and classroom courses with a $9 Hobby tier and $99 flat Pro tier.",
+      "pros": ["Start for just $9/mo on Hobby or cap platform fees at $99/mo on Pro", "Industry-leading member engagement & leaderboards", "Built-in organic Skool discovery search"],
+      "cons": ["One plan per community group", "Minimal visual branding customization by design"],
+      "best_for": "Paid communities, coaching cohorts, and course creators optimizing retention",
+      "tiers": [
+        {"name": "Hobby ($9/mo + 10% All-In)", "monthly_fee": 9, "platform_pct": 10.0, "platform_fixed": 0.0, "processing_pct": 0.0, "processing_fixed": 0.0},
+        {"name": "Pro ($99/mo + 2.9% Processing)", "monthly_fee": 99, "platform_pct": 0.0, "platform_fixed": 0.0, "processing_pct": 2.9, "processing_fixed": 0.30}
+      ]
+    },
+    {
+      "id": "teachable",
+      "name": "Teachable",
+      "category": "courses-communities",
+      "summary": "Dedicated course LMS with US/EU tax handling, charging 5% on the entry Starter tier or 0% on the Builder/Pro tier.",
+      "pros": ["Handles student tax collection as back-office checkout", "Order bumps, upsells, and student certificates", "0% platform fee once upgraded to Builder ($119/mo)"],
+      "cons": ["Entry $39/mo tier still charges a 5% transaction cut", "Community features are less engaging than Skool"],
+      "best_for": "Structured self-paced video academies with upsell funnels",
+      "tiers": [
+        {"name": "Starter ($39/mo + 5%)", "monthly_fee": 39, "platform_pct": 5.0, "platform_fixed": 0.0, "processing_pct": 2.9, "processing_fixed": 0.30},
+        {"name": "Builder ($119/mo + 0%)", "monthly_fee": 119, "platform_pct": 0.0, "platform_fixed": 0.0, "processing_pct": 2.9, "processing_fixed": 0.30}
+      ]
+    },
+    {
+      "id": "thinkific",
+      "name": "Thinkific",
+      "category": "courses-communities",
+      "summary": "0% platform transaction fees starting on its entry $36/mo paid plan, making it one of the highest-margin dedicated course hosts.",
+      "pros": ["0% transaction fee even on the $36/mo Basic plan", "Comprehensive quizzes, assignments, and drip schedules", "Strong white-label custom domain options"],
+      "cons": ["Fewer built-in email marketing automations than Kajabi", "Design builder takes slightly more setup"],
+      "best_for": "Educators wanting 0% platform fees without paying $119+/mo upfront",
+      "tiers": [
+        {"name": "Basic ($36/mo + 0%)", "monthly_fee": 36, "platform_pct": 0.0, "platform_fixed": 0.0, "processing_pct": 2.9, "processing_fixed": 0.30},
+        {"name": "Start ($74/mo + 0%)", "monthly_fee": 74, "platform_pct": 0.0, "platform_fixed": 0.0, "processing_pct": 2.9, "processing_fixed": 0.30}
+      ]
+    },
+    {
+      "id": "podia",
+      "name": "Podia",
+      "category": "courses-communities",
+      "summary": "Clean all-in-one website, digital downloads, courses, and email platform with 5% fee on Mover ($33/mo) or 0% on Shaker ($75/mo).",
+      "pros": ["Replaces separate site builder, Gumroad, and course host", "0% fee tier ($75/mo) is cheaper than Teachable or Kajabi", "Friendly UX and fast support"],
+      "cons": ["Mover plan charges 5% transaction fee", "Less advanced LMS testing/certifications than Thinkific"],
+      "best_for": "Solo creators bundling courses, webinars, and digital downloads under one roof",
+      "tiers": [
+        {"name": "Mover ($33/mo + 5%)", "monthly_fee": 33, "platform_pct": 5.0, "platform_fixed": 0.0, "processing_pct": 2.9, "processing_fixed": 0.30},
+        {"name": "Shaker ($75/mo + 0%)", "monthly_fee": 75, "platform_pct": 0.0, "platform_fixed": 0.0, "processing_pct": 2.9, "processing_fixed": 0.30}
+      ]
+    },
+    {
+      "id": "kajabi",
+      "name": "Kajabi",
+      "category": "courses-communities",
+      "summary": "Premium all-in-one knowledge business suite (website, email funnels, courses, podcasts, mobile app) with 0% platform transaction fees.",
+      "pros": ["0% Kajabi transaction fees across plans", "Eliminates separate bills for email, landing pages, and courses", "Branded mobile app ecosystem"],
+      "cons": ["Highest starting fixed monthly subscription", "Overkill below $1,500/mo in revenue"],
+      "best_for": "Established creators earning $3,000+/mo consolidating multiple SaaS subscriptions",
+      "tiers": [
+        {"name": "Kickstarter ($71/mo Annual)", "monthly_fee": 71, "platform_pct": 0.0, "platform_fixed": 0.0, "processing_pct": 2.9, "processing_fixed": 0.30},
+        {"name": "Basic ($119/mo Annual)", "monthly_fee": 119, "platform_pct": 0.0, "platform_fixed": 0.0, "processing_pct": 2.9, "processing_fixed": 0.30}
+      ]
+    },
+    {
+      "id": "zapier",
+      "name": "Zapier",
+      "category": "automation-ai",
+      "billing_unit": "zapier_tasks",
+      "summary": "Easiest no-code connector with 7,000+ apps, but bills per action step—making high-volume multi-step workflows expensive.",
+      "pros": ["Largest app integration catalog (7,000+ SaaS tools)", "Fastest setup for non-technical teams", "Free trigger execution (only action steps count)"],
+      "cons": ["Per-task pricing multiplies rapidly on 5-15 step workflows", "5x-10x pricier than Make or n8n at high volume"],
+      "best_for": "Low-volume business glue where obscure SaaS connectors save engineering hours",
+      "tiers": [
+        {"name": "Professional (750 Tasks)", "monthly_fee": 20, "included_units": 750, "overage_per_1k": 32.0},
+        {"name": "Professional (2k Tasks)", "monthly_fee": 49, "included_units": 2000, "overage_per_1k": 27.0},
+        {"name": "Professional (10k Tasks)", "monthly_fee": 129, "included_units": 10000, "overage_per_1k": 16.0},
+        {"name": "Professional (50k Tasks)", "monthly_fee": 389, "included_units": 50000, "overage_per_1k": 10.0},
+        {"name": "Team (100k Tasks)", "monthly_fee": 599, "included_units": 100000, "overage_per_1k": 8.0}
+      ]
+    },
+    {
+      "id": "make",
+      "name": "Make.com",
+      "category": "automation-ai",
+      "billing_unit": "make_ops",
+      "summary": "Visual canvas workflow builder offering 10,000+ operations per month starting at $9/mo—often 70%-85% cheaper than Zapier.",
+      "pros": ["10,000 operations included on $9-$16/mo base plans", "Visual branching, routers, iterators, and HTTP/JSON tools", "Generous free tier (1,000 ops/mo)"],
+      "cons": ["Counts trigger check + each module as 1 operation", "Slightly steeper visual learning curve than linear Zaps"],
+      "best_for": "Agencies, faceless content pipelines, and AI automations running 5,000-200,000 ops/mo",
+      "tiers": [
+        {"name": "Core (10k Ops)", "monthly_fee": 9, "included_units": 10000, "overage_per_1k": 1.10},
+        {"name": "Pro (10k Ops)", "monthly_fee": 16, "included_units": 10000, "overage_per_1k": 1.60},
+        {"name": "Pro (40k Ops)", "monthly_fee": 34, "included_units": 40000, "overage_per_1k": 1.10},
+        {"name": "Pro (150k Ops)", "monthly_fee": 106, "included_units": 150000, "overage_per_1k": 0.85}
+      ]
+    },
+    {
+      "id": "n8n-cloud",
+      "name": "n8n Cloud",
+      "category": "automation-ai",
+      "billing_unit": "n8n_executions",
+      "summary": "AI-native workflow engine billed per full workflow run regardless of whether your flow has 3 steps or 50 AI agent nodes.",
+      "pros": ["1 workflow execution = 1 unit even with 30+ internal steps/loops", "Native LangChain AI agents, JS/Python code nodes, and webhooks", "Also 100% self-hostable via Docker for near-$0 infra cost"],
+      "cons": ["Fewer niche consumer integrations out-of-the-box vs Zapier", "Best suited for builders comfortable with JSON/APIs"],
+      "best_for": "Complex multi-step AI pipelines, scraping/content loops, and cost-conscious builders",
+      "tiers": [
+        {"name": "Starter (2.5k Runs)", "monthly_fee": 20, "included_units": 2500, "overage_per_1k": 10.0},
+        {"name": "Pro (10k Runs)", "monthly_fee": 50, "included_units": 10000, "overage_per_1k": 6.0},
+        {"name": "Pro (50k Runs)", "monthly_fee": 120, "included_units": 50000, "overage_per_1k": 3.5}
+      ]
+    },
+    {
+      "id": "shopify",
+      "name": "Shopify",
+      "category": "ecommerce-web",
+      "summary": "Gold-standard hosted e-commerce platform with 0% extra platform fee via Shopify Payments and lower card rates as you upgrade tiers.",
+      "pros": ["Highest-converting Shop Pay checkout on the internet", "Card processing drops from 2.9% to 2.5% on higher plans", "Massive app ecosystem & fulfillment integrations"],
+      "cons": ["Paid third-party apps can add $50-$200/mo", "2% extra fee if you refuse Shopify Payments"],
+      "best_for": "Dedicated physical or high-volume digital product brands scaling revenue",
+      "tiers": [
+        {"name": "Basic ($29/mo)", "monthly_fee": 29, "platform_pct": 0.0, "platform_fixed": 0.0, "processing_pct": 2.9, "processing_fixed": 0.30},
+        {"name": "Grow ($79/mo)", "monthly_fee": 79, "platform_pct": 0.0, "platform_fixed": 0.0, "processing_pct": 2.7, "processing_fixed": 0.30},
+        {"name": "Advanced ($299/mo)", "monthly_fee": 299, "platform_pct": 0.0, "platform_fixed": 0.0, "processing_pct": 2.5, "processing_fixed": 0.30}
+      ]
+    },
+    {
+      "id": "woocommerce-hostinger",
+      "name": "WooCommerce (Hostinger)",
+      "category": "ecommerce-web",
+      "summary": "Self-owned WordPress + WooCommerce store running on managed Hostinger cloud hosting with $0 platform fees and full SEO control.",
+      "pros": ["Lowest fixed monthly overhead (~$12/mo managed hosting)", "0% platform transaction fee forever", "Unmatched content/programmatic SEO plugin ecosystem"],
+      "cons": ["You manage WordPress plugin updates", "Checkout UX requires good theme setup"],
+      "best_for": "Bootstrapped stores, SEO-led affiliate + commerce sites, and maximum margin owners",
+      "tiers": [
+        {"name": "Managed Cloud WP ($12/mo)", "monthly_fee": 12, "platform_pct": 0.0, "platform_fixed": 0.0, "processing_pct": 2.9, "processing_fixed": 0.30}
+      ]
+    },
+    {
+      "id": "framer",
+      "name": "Framer (+ Stripe/Lemon)",
+      "category": "ecommerce-web",
+      "summary": "Blazing-fast design-driven site builder loved by startups and template creators, charging 0% Framer transaction fees.",
+      "pros": ["0% Framer fee when pairing with Stripe Links or Lemon Squeezy", "Fastest way to ship Apple-grade landing pages", "Built-in CMS, localization, and animations"],
+      "cons": ["Not built for 1,000-SKU physical inventory management", "Relies on embedded/linked checkout"],
+      "best_for": "SaaS landing pages, digital template businesses, agencies, and high-converting micro-sites",
+      "tiers": [
+        {"name": "Pro Site ($30/mo)", "monthly_fee": 30, "platform_pct": 0.0, "platform_fixed": 0.0, "processing_pct": 2.9, "processing_fixed": 0.30}
+      ]
+    },
+    {
+      "id": "webflow",
+      "name": "Webflow E-Commerce",
+      "category": "ecommerce-web",
+      "summary": "Visual front-end & CMS powerhouse offering native e-commerce with 2% fee on Standard ($29/mo) or 0% fee on Plus ($74/mo).",
+      "pros": ["Complete CSS/DOM layout freedom without coding", "0% transaction fee on Plus ($74/mo)", "Strong programmatic CMS collections"],
+      "cons": ["2% fee on the entry $29/mo e-commerce tier", "Fewer native fulfillment features than Shopify"],
+      "best_for": "Design-first brands and custom digital/boutique catalogs",
+      "tiers": [
+        {"name": "Standard ($29/mo + 2%)", "monthly_fee": 29, "platform_pct": 2.0, "platform_fixed": 0.0, "processing_pct": 2.9, "processing_fixed": 0.30},
+        {"name": "Plus ($74/mo + 0%)", "monthly_fee": 74, "platform_pct": 0.0, "platform_fixed": 0.0, "processing_pct": 2.9, "processing_fixed": 0.30}
+      ]
+    },
+    {
+      "id": "squarespace",
+      "name": "Squarespace Commerce",
+      "category": "ecommerce-web",
+      "summary": "Polished template store builder with 2% fee on Core ($23/mo) or 0% online store fee on Plus ($39/mo).",
+      "pros": ["Polished visual templates ready in an afternoon", "0% Squarespace store fee starting at $39/mo", "Includes appointments, digital content, and invoicing"],
+      "cons": ["Slower page speed metrics than Framer or static hosts", "Smaller third-party app marketplace than Shopify"],
+      "best_for": "Service businesses, photographers, and small curated boutiques",
+      "tiers": [
+        {"name": "Core ($23/mo + 2%)", "monthly_fee": 23, "platform_pct": 2.0, "platform_fixed": 0.0, "processing_pct": 2.9, "processing_fixed": 0.30},
+        {"name": "Plus ($39/mo + 0%)", "monthly_fee": 39, "platform_pct": 0.0, "platform_fixed": 0.0, "processing_pct": 2.9, "processing_fixed": 0.30}
+      ]
+    },
+    {
+      "id": "fiverr",
+      "name": "Fiverr",
+      "category": "freelance",
+      "summary": "Inbound gig marketplace bringing passive buyer search traffic, but takes a flat 20% cut of every dollar you earn including tips.",
+      "pros": ["Inbound buyers search for your packaged gig directly", "No cold pitching or Connects bidding required", "$0 fixed monthly fee"],
+      "cons": ["Massive 20% freelancer fee ($1,200 lost on every $6,000 billed!)", "14-day clearing delay on standard payouts"],
+      "best_for": "Productized micro-services acquiring first buyer reviews before moving to direct retainers",
+      "tiers": [
+        {"name": "Marketplace (20% Cut)", "monthly_fee": 0, "platform_pct": 20.0, "platform_fixed": 0.0, "processing_pct": 0.0, "processing_fixed": 0.0}
+      ]
+    },
+    {
+      "id": "upwork",
+      "name": "Upwork",
+      "category": "freelance",
+      "summary": "Largest B2B freelance contract marketplace charging a 10% service fee plus Connects bidding costs.",
+      "pros": ["Half of Fiverr's percentage cut (10% vs 20%)", "Escrow & hourly protection for larger B2B contracts", "Huge daily volume of serious client postings"],
+      "cons": ["10% fee still costs $6,000/yr on $60k income", "Paid Connects required to apply for jobs (~$20/mo avg)"],
+      "best_for": "B2B developers, marketers, and specialists landing $1,000-$10,000+ contracts",
+      "tiers": [
+        {"name": "Standard 10% + Connects", "monthly_fee": 20, "platform_pct": 10.0, "platform_fixed": 0.0, "processing_pct": 0.0, "processing_fixed": 0.0}
+      ]
+    },
+    {
+      "id": "contra",
+      "name": "Contra",
+      "category": "freelance",
+      "summary": "Commission-free independent work network where freelancers keep 100% of their invoiced contract amount (client pays the platform fee).",
+      "pros": ["0% freelancer commission—keep every dollar you quote", "Sleek portfolio + contract & escrow management", "Free tier works immediately for client invoicing"],
+      "cons": ["Smaller organic job board volume than Upwork", "Advanced discovery analytics require Contra Pro ($29/mo)"],
+      "best_for": "Designers, engineers, and marketers bringing direct clients or pitching tech startups",
+      "tiers": [
+        {"name": "Free Independent (0% Cut)", "monthly_fee": 0, "platform_pct": 0.0, "platform_fixed": 0.0, "processing_pct": 0.0, "processing_fixed": 0.0}
+      ]
+    },
+    {
+      "id": "wise-direct",
+      "name": "Wise Business (Direct Invoice)",
+      "category": "freelance",
+      "summary": "Invoice international clients directly with local US/EU/UK bank details and low ~0.5% currency/transfer cost—keeping ~99.5% of earnings.",
+      "pros": ["Near-zero cost (~0.4%-0.6% FX, $0 on same-currency local bank transfers)", "Local USD, EUR, GBP account numbers from anywhere in the world", "No monthly subscription"],
+      "cons": ["No marketplace lead generation—you source your own clients", "No built-in dispute escrow"],
+      "best_for": "Global freelancers, agencies, and remote contractors billing repeat clients directly",
+      "tiers": [
+        {"name": "Direct Bank / FX (~0.5% Avg)", "monthly_fee": 0, "platform_pct": 0.0, "platform_fixed": 0.0, "processing_pct": 0.5, "processing_fixed": 0.0}
+      ]
+    }
+  ]
+}

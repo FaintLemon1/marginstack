@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect x="48" y="48" width="1184" height="624" rx="28" fill="#111827" stroke="#263248" stroke-width="3"/>
+
+  <!-- Top Pill -->
+  <rect x="96" y="100" width="430" height="44" rx="22" fill="#064e3b" stroke="#10b981" stroke-width="1.5"/>
+  <text x="122" y="128" fill="#34d399" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="800" letter-spacing="1">2027 GOOGLE SHEETS + EXCEL + PLAYBOOK</text>
+
+  <!-- Headline -->
+  <text x="96" y="220" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="58" font-weight="900">Creator &amp; Indie SaaS</text>
+  <text x="96" y="292" fill="url(#accent)" font-family="Inter, Arial, sans-serif" font-size="62" font-weight="900">Margin OS (2027)</text>
+
+  <text x="96" y="356" fill="#94a3b8" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="500">Stop losing 10%–20% of your revenue to hidden platform cuts.</text>
+
+  <!-- Bullet list -->
+  <text x="96" y="432" fill="#e2e8f0" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700">&#10003;  29-Platform Break-Even Fee Matrix (Auto-Formulas)</text>
+  <text x="96" y="480" fill="#e2e8f0" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700">&#10003;  12-Month MRR, Churn &amp; Unit Economics Simulator</text>
+  <text x="96" y="528" fill="#e2e8f0" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700">&#10003;  Monthly Payout &amp; 25% Tax Reserve Tracker</text>
+  <text x="96" y="576" fill="#e2e8f0" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700">&#10003;  Zero-Churn Migration Playbook (Substack, Gumroad, Zapier)</text>
+
+  <!-- Right Side Comparison Mock Card -->
+  <rect x="780" y="130" width="400" height="460" rx="22" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+  <text x="816" y="182" fill="#94a3b8" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700">AT $5,000/MO SALES ($60K/YR)</text>
+
+  <rect x="816" y="212" width="328" height="92" rx="14" fill="#2a121f" stroke="#f43f5e" stroke-width="1.5"/>
+  <text x="838" y="248" fill="#fda4af" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700">10% Fee Stack</text>
+  <text x="838" y="284" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="900">-$9,660 / year lost</text>
+
+  <rect x="816" y="328" width="328" height="96" rx="14" fill="#063229" stroke="#10b981" stroke-width="2"/>
+  <text x="838" y="364" fill="#6ee7b7" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700">Optimized Flat Stack</text>
+  <text x="838" y="402" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="900">-$2,460 / year fees</text>
+
+  <rect x="816" y="456" width="328" height="96" rx="14" fill="#10b981"/>
+  <text x="844" y="494" fill="#022c22" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="800">NET PROFIT RECOVERED</text>
+  <text x="844" y="534" fill="#022c22" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="900">+$7,200 / YEAR</text>
+</svg>

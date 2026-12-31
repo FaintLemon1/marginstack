@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1350" fill="url(#bg)"/>
+  <rect x="54" y="54" width="972" height="1242" rx="34" fill="#111827" stroke="#263248" stroke-width="3"/>
+
+  <!-- Pill -->
+  <rect x="104" y="114" width="460" height="50" rx="25" fill="#064e3b" stroke="#10b981" stroke-width="2"/>
+  <text x="134" y="147" fill="#34d399" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="800" letter-spacing="1">2027 DIGITAL PRODUCTS FEE MATH</text>
+
+  <!-- Title -->
+  <text x="104" y="246" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="54" font-weight="900">Gumroad vs Payhip</text>
+  <text x="104" y="306" fill="#94a3b8" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="600">At $5,000/mo sales ($20 avg order price)</text>
+
+  <!-- Expensive Card -->
+  <rect x="104" y="366" width="872" height="230" rx="24" fill="#26121e" stroke="#f43f5e" stroke-width="2.5"/>
+  <text x="148" y="428" fill="#fda4af" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="800">GUMROAD (Flat 10% + $0.50)</text>
+  <text x="148" y="514" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="64" font-weight="900">$10,140 / year in fees</text>
+  <text x="148" y="564" fill="#fecdd3" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="600">($845/month total platform + payment fees)</text>
+
+  <!-- Cheaper Winner Card -->
+  <rect x="104" y="636" width="872" height="230" rx="24" fill="#062e26" stroke="#10b981" stroke-width="3"/>
+  <text x="148" y="698" fill="#6ee7b7" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="800">WINNER: PAYHIP (Pro ($99/mo + 0%))</text>
+  <text x="148" y="784" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="64" font-weight="900">$3,828 / year in fees</text>
+  <text x="148" y="834" fill="#a7f3d0" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="600">($319/month total platform + payment fees)</text>
+
+  <!-- Savings Callout -->
+  <rect x="104" y="914" width="872" height="220" rx="24" fill="#10b981"/>
+  <text x="148" y="978" fill="#022c22" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="900" letter-spacing="1">PROFIT KEPT IN YOUR POCKET</text>
+  <text x="148" y="1058" fill="#022c22" font-family="Inter, Arial, sans-serif" font-size="68" font-weight="900">+$6,312 / YEAR SAVED</text>
+  <text x="148" y="1108" fill="#064e3b" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="800">That is +$18,936 saved over 3 years at the exact same volume.</text>
+
+  <!-- Footer URL -->
+  <text x="104" y="1224" fill="#94a3b8" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700">Run your exact numbers free: marginstack.pages.dev/compare/gumroad-vs-payhip-calculator/</text>
+</svg>

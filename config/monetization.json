@@ -1,0 +1,200 @@
+{
+  "brand": {
+    "name": "MarginStack",
+    "tagline": "2027 Creator & SaaS Fee Calculators — Keep More of What You Earn",
+    "domain": "https://marginstack.pages.dev",
+    "support_email": "hello@marginstack.dev",
+    "year": 2027
+  },
+  "analytics": {
+    "google_analytics_id": "",
+    "plausible_domain": "",
+    "google_adsense_client_id": ""
+  },
+  "digital_product": {
+    "enabled": true,
+    "title": "2027 Creator & Indie SaaS Margin OS",
+    "subtitle": "Complete Spreadsheet Financial Model (Google Sheets / Excel CSVs) + Platform Break-Even Matrix + Tax & Payout Playbook.",
+    "price_display": "$19",
+    "original_price_display": "$49",
+    "checkout_url": "/digital-product/#get-instant-access",
+    "gumroad_url_override": "",
+    "cta_label": "Download the 2027 Margin OS ($19) →"
+  },
+  "affiliate_links": {
+    "beehiiv": {
+      "url": "https://www.beehiiv.com/?utm_source=marginstack&utm_medium=calculator",
+      "commission_note": "50% recurring for 12 months",
+      "signup_portal": "https://www.beehiiv.com/partners",
+      "badge": "0% Platform Fee Winner"
+    },
+    "kit": {
+      "url": "https://kit.com/?utm_source=marginstack&utm_medium=calculator",
+      "commission_note": "30% recurring for 24 months",
+      "signup_portal": "https://kit.com/affiliates",
+      "badge": "Best for Creator Funnels"
+    },
+    "ghost": {
+      "url": "https://ghost.org/?utm_source=marginstack&utm_medium=calculator",
+      "commission_note": "30% recurring",
+      "signup_portal": "https://ghost.org/referrals/",
+      "badge": "0% Fee Open Publishing"
+    },
+    "substack": {
+      "url": "https://substack.com/",
+      "commission_note": "No affiliate program (comparison benchmark)",
+      "signup_portal": "",
+      "badge": "10% Revenue Cut"
+    },
+    "lemon-squeezy": {
+      "url": "https://www.lemonsqueezy.com/?utm_source=marginstack&utm_medium=calculator",
+      "commission_note": "Merchant of Record global tax handled",
+      "signup_portal": "https://www.lemonsqueezy.com/",
+      "badge": "5% All-In Global Tax MoR"
+    },
+    "paddle": {
+      "url": "https://www.paddle.com/?utm_source=marginstack&utm_medium=calculator",
+      "commission_note": "SaaS Merchant of Record",
+      "signup_portal": "https://www.paddle.com/partners",
+      "badge": "Best for B2B SaaS MoR"
+    },
+    "payhip": {
+      "url": "https://payhip.com/?utm_source=marginstack&utm_medium=calculator",
+      "commission_note": "Up to 50% affiliate program",
+      "signup_portal": "https://payhip.com/affiliates",
+      "badge": "Best Budget Gumroad Alternative"
+    },
+    "whop": {
+      "url": "https://whop.com/?utm_source=marginstack&utm_medium=calculator",
+      "commission_note": "Recurring creator referral rewards",
+      "signup_portal": "https://whop.com/affiliates/",
+      "badge": "Low 3% Platform Fee"
+    },
+    "stan-store": {
+      "url": "https://www.stan.store/?utm_source=marginstack&utm_medium=calculator",
+      "commission_note": "20% recurring commission",
+      "signup_portal": "https://www.stan.store/",
+      "badge": "0% Fee Link-in-Bio Store"
+    },
+    "gumroad": {
+      "url": "https://gumroad.com/",
+      "commission_note": "Comparison benchmark (10% + $0.50 fee)",
+      "signup_portal": "",
+      "badge": "10% + $0.50 Per Sale"
+    },
+    "stripe": {
+      "url": "https://stripe.com/",
+      "commission_note": "Direct payment processor benchmark",
+      "signup_portal": "",
+      "badge": "Lowest Raw Card Rate"
+    },
+    "skool": {
+      "url": "https://www.skool.com/?utm_source=marginstack&utm_medium=calculator",
+      "commission_note": "40% recurring FOR LIFE",
+      "signup_portal": "https://www.skool.com/affiliates",
+      "badge": "#1 Community + Courses"
+    },
+    "teachable": {
+      "url": "https://teachable.com/?utm_source=marginstack&utm_medium=calculator",
+      "commission_note": "Up to 30% recurring for 12 months",
+      "signup_portal": "https://teachable.com/partners",
+      "badge": "Popular Course Platform"
+    },
+    "thinkific": {
+      "url": "https://www.thinkific.com/?utm_source=marginstack&utm_medium=calculator",
+      "commission_note": "30% recurring for life",
+      "signup_portal": "https://www.thinkific.com/affiliates/",
+      "badge": "0% Transaction Fee Courses"
+    },
+    "podia": {
+      "url": "https://www.podia.com/?utm_source=marginstack&utm_medium=calculator",
+      "commission_note": "30% recurring commission",
+      "signup_portal": "https://www.podia.com/affiliates",
+      "badge": "All-in-One Creator Store"
+    },
+    "kajabi": {
+      "url": "https://kajabi.com/?utm_source=marginstack&utm_medium=calculator",
+      "commission_note": "30% recurring for life",
+      "signup_portal": "https://kajabi.com/partners",
+      "badge": "0% Fee Enterprise Suite"
+    },
+    "patreon": {
+      "url": "https://www.patreon.com/",
+      "commission_note": "Comparison benchmark (8% platform cut)",
+      "signup_portal": "",
+      "badge": "8% Creator Cut"
+    },
+    "make": {
+      "url": "https://www.make.com/en/register?utm_source=marginstack&utm_medium=calculator",
+      "commission_note": "20% recurring for 24 months",
+      "signup_portal": "https://www.make.com/en/partners/affiliates",
+      "badge": "Best Zapier Value Winner"
+    },
+    "n8n-cloud": {
+      "url": "https://n8n.io/?utm_source=marginstack&utm_medium=calculator",
+      "commission_note": "30% recurring for 12 months",
+      "signup_portal": "https://n8n.io/affiliates/",
+      "badge": "Charged Per Run, Not Per Step"
+    },
+    "zapier": {
+      "url": "https://zapier.com/",
+      "commission_note": "Comparison benchmark (per-step billing)",
+      "signup_portal": "",
+      "badge": "7,000+ Integrations"
+    },
+    "shopify": {
+      "url": "https://www.shopify.com/?utm_source=marginstack&utm_medium=calculator",
+      "commission_note": "Up to $150 CPA per store referral",
+      "signup_portal": "https://www.shopify.com/affiliates",
+      "badge": "#1 E-Commerce Engine"
+    },
+    "woocommerce-hostinger": {
+      "url": "https://www.hostinger.com/woocommerce-hosting?utm_source=marginstack&utm_medium=calculator",
+      "commission_note": "Up to 60% CPA ($60-$150 per sale)",
+      "signup_portal": "https://www.hostinger.com/affiliates",
+      "badge": "Lowest Total Store Cost"
+    },
+    "framer": {
+      "url": "https://www.framer.com/?utm_source=marginstack&utm_medium=calculator",
+      "commission_note": "50% recurring for 12 months",
+      "signup_portal": "https://www.framer.com/affiliates/",
+      "badge": "0% Fee Modern Web Builder"
+    },
+    "webflow": {
+      "url": "https://webflow.com/?utm_source=marginstack&utm_medium=calculator",
+      "commission_note": "50% recurring for 12 months",
+      "signup_portal": "https://webflow.com/affiliates",
+      "badge": "Pro Visual CMS"
+    },
+    "squarespace": {
+      "url": "https://www.squarespace.com/?utm_source=marginstack&utm_medium=calculator",
+      "commission_note": "$100-$200 CPA via Impact",
+      "signup_portal": "https://www.squarespace.com/affiliates",
+      "badge": "Simple Store Templates"
+    },
+    "fiverr": {
+      "url": "https://www.fiverr.com/?utm_source=marginstack&utm_medium=calculator",
+      "commission_note": "$15-$150 CPA + 10% revshare",
+      "signup_portal": "https://affiliates.fiverr.com/",
+      "badge": "20% Marketplace Cut"
+    },
+    "upwork": {
+      "url": "https://www.upwork.com/",
+      "commission_note": "Affiliate via Impact",
+      "signup_portal": "https://www.upwork.com/affiliates",
+      "badge": "10% Contract Fee"
+    },
+    "contra": {
+      "url": "https://contra.com/?utm_source=marginstack&utm_medium=calculator",
+      "commission_note": "Referral rewards",
+      "signup_portal": "https://contra.com/",
+      "badge": "0% Freelancer Commission"
+    },
+    "wise-direct": {
+      "url": "https://wise.com/us/business/?utm_source=marginstack&utm_medium=calculator",
+      "commission_note": "$15-$65 CPA via Partnerize",
+      "signup_portal": "https://wise.com/gb/affiliate-program/",
+      "badge": "Keep ~99.5% Direct Payout"
+    }
+  }
+}

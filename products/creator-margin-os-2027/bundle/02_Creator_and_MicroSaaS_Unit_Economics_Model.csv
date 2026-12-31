@@ -1,0 +1,23 @@
+ASSUMPTION,VALUE,NOTES
+Starting Active Customers / Subscribers,120,Edit B2
+New Customers Acquired per Month,35,Edit B3
+Monthly Customer Churn Rate (%),4.5,Edit B4
+Average Monthly Price per Customer ($),29,Edit B5
+Platform + Payment Processing Rate (%),3.5,Edit B6 (Use Tab 1 to find your exact stack rate)
+Fixed Monthly SaaS & Hosting Overhead ($),85,Edit B7
+Monthly Ad / Acquisition Spend ($),150,Edit B8
+,,
+Month,Active Customers,Gross MRR ($),Platform & Card Fees ($),Fixed SaaS Overhead ($),Acquisition Spend ($),Net Pre-Tax Profit ($),Profit Margin (%)
+Month 1,=B2,"=B11*$B$5","=C11*($B$6/100)",=$B$7,=$B$8,"=C11-D11-E11-F11","=(G11/C11)*100"
+Month 2,"=ROUND(B11*(1-$B$4/100)+$B$3,0)","=B12*$B$5","=C12*($B$6/100)",=$B$7,=$B$8,"=C12-D12-E12-F12","=(G12/C12)*100"
+Month 3,"=ROUND(B12*(1-$B$4/100)+$B$3,0)","=B13*$B$5","=C13*($B$6/100)",=$B$7,=$B$8,"=C13-D13-E13-F13","=(G13/C13)*100"
+Month 4,"=ROUND(B13*(1-$B$4/100)+$B$3,0)","=B14*$B$5","=C14*($B$6/100)",=$B$7,=$B$8,"=C14-D14-E14-F14","=(G14/C14)*100"
+Month 5,"=ROUND(B14*(1-$B$4/100)+$B$3,0)","=B15*$B$5","=C15*($B$6/100)",=$B$7,=$B$8,"=C15-D15-E15-F15","=(G15/C15)*100"
+Month 6,"=ROUND(B15*(1-$B$4/100)+$B$3,0)","=B16*$B$5","=C16*($B$6/100)",=$B$7,=$B$8,"=C16-D16-E16-F16","=(G16/C16)*100"
+Month 7,"=ROUND(B16*(1-$B$4/100)+$B$3,0)","=B17*$B$5","=C17*($B$6/100)",=$B$7,=$B$8,"=C17-D17-E17-F17","=(G17/C17)*100"
+Month 8,"=ROUND(B17*(1-$B$4/100)+$B$3,0)","=B18*$B$5","=C18*($B$6/100)",=$B$7,=$B$8,"=C18-D18-E18-F18","=(G18/C18)*100"
+Month 9,"=ROUND(B18*(1-$B$4/100)+$B$3,0)","=B19*$B$5","=C19*($B$6/100)",=$B$7,=$B$8,"=C19-D19-E19-F19","=(G19/C19)*100"
+Month 10,"=ROUND(B19*(1-$B$4/100)+$B$3,0)","=B20*$B$5","=C20*($B$6/100)",=$B$7,=$B$8,"=C20-D20-E20-F20","=(G20/C20)*100"
+Month 11,"=ROUND(B20*(1-$B$4/100)+$B$3,0)","=B21*$B$5","=C21*($B$6/100)",=$B$7,=$B$8,"=C21-D21-E21-F21","=(G21/C21)*100"
+Month 12,"=ROUND(B21*(1-$B$4/100)+$B$3,0)","=B22*$B$5","=C22*($B$6/100)",=$B$7,=$B$8,"=C22-D22-E22-F22","=(G22/C22)*100"
+12-MONTH TOTAL,,=SUM(C11:C22),=SUM(D11:D22),=SUM(E11:E22),=SUM(F11:F22),=SUM(G11:G22),"=(G23/C23)*100"
