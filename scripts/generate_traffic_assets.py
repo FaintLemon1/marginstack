@@ -96,7 +96,8 @@ def make_infographic_svg(
   <text x="148" y="1108" fill="#064e3b" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="800">That is +${three_yr:,.0f} saved over 3 years at the exact same volume.</text>
 
   <!-- Footer URL -->
-  <text x="104" y="1224" fill="#94a3b8" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700">Run your exact numbers free: {esc(domain_label)}{esc(calc_path)}</text>
+  <text x="104" y="1212" fill="#94a3b8" font-family="DejaVu Sans, Inter, Arial, sans-serif" font-size="22" font-weight="700">Run your exact numbers free (interactive slider):</text>
+  <text x="104" y="1252" fill="#34d399" font-family="DejaVu Sans, Inter, Arial, sans-serif" font-size="18" font-weight="800">{esc(domain_label)}{esc(calc_path)}</text>
 </svg>
 """
 
